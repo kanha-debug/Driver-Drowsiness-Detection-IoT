@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Driver Drowsiness Detection
 
 A real-time driver drowsiness detection prototype built with Python, OpenCV, and a TensorFlow/Keras convolutional neural network. It uses a webcam to detect a face and eyes, classifies eye images as **closed** or **open**, and displays an alert. If closed eyes are detected continuously for about two seconds, the program sounds a beep.
@@ -116,3 +117,7 @@ Replace the URL with your repository's actual URL. Review `git status` before co
 - The camera is selected as device `0` in the current script. If your webcam is not detected, check that it is available to other applications.
 - The alarm uses `winsound.Beep`, so the real-time script is Windows-specific.
 - Model accuracy depends on the quality and variety of the training images and should be evaluated before any demonstration.
+=======
+# Driver-Drowsiness-Detection-IoT
+Driver Drowsiness Detection System using Python, OpenCV, MediaPipe and ESP32.
+>>>>>>> d7e8cb15391124a17446e15ddfea750c8009b8d4
